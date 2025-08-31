@@ -1,0 +1,6 @@
+@ASP_HW__IDontRemember2_HostAddress = http://localhost:5074
+
+GET {{ASP_HW__IDontRemember2_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
